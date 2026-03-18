@@ -1,0 +1,16 @@
+backend2/models/
+backend2/runs/
+backend2/data/apple_images/
+backend2/data/disease_images/
+*.pt
+*.h5
+*.pkl
+*.jpg
+*.jpeg
+*.png
+*.csv
+backend2/models/*.h5
+backend2/*.whl
+__pycache__/
+*.pyc
+.env
